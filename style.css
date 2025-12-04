@@ -1,0 +1,76 @@
+body, h1, h2, p, ul, li {
+margin: 0;
+padding: 0;
+}
+body {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+}
+header {
+background-color: #333;
+color: #fff;
+text-align: center;
+padding-top: 10px;
+}
+.logo img{
+    max-width:100px;
+    height:auto;
+    float:left;
+}
+nav {
+background-color: #444;
+}
+.menu {
+list-style: none;
+display: flex;
+justify-content: center;
+}
+.menu li {
+margin: 0 1rem;
+position: relative;
+}
+.menu a {
+color: #fff;
+text-decoration: none;
+transition: color 0.3s;
+}
+.menu a:hover {
+color: #ff9900;
+}
+.submenu-content {
+display: none;
+position: absolute;
+background-color: #4631b3;
+list-style: none;
+}
+.submenu:hover .submenu-content {
+display: block;
+}
+main {
+padding: 2rem;
+}
+footer {
+text-align: center;
+padding: 1rem 0;
+background-color: #444;
+color: #fff;
+position: fixed;
+bottom: 0;
+width:100%;
+
+}
+.social-links a {
+color: #ff0000;
+text-decoration: none;
+margin: 0 10px;
+}
+.col img{
+    float:right;
+    width:480px;
+    height:300px;
+}
+
+
+
+
+
